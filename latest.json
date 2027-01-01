@@ -1,0 +1,520 @@
+{
+ "date": "2027-01-01",
+ "dayLabel": "Friday, January 1, 2027",
+ "intro": "The Inuit knew where a lost ship had gone, if only the searchers had listened. Today's stories are about who gets heard, from a bridge in Istanbul to the headphones in your ears.",
+ "jokes": [
+  {
+   "punch": "The camel couldn't get over the hump.",
+   "setup": "Why did the elephant beat the camel?"
+  },
+  {
+   "punch": "\"Finally! I've been feeling a bit run-down for six million years.\"",
+   "setup": "What did the Grand Canyon say when it got money for repairs?"
+  },
+  {
+   "punch": "Half of it was already home.",
+   "setup": "Why did the car get homesick at the border?"
+  },
+  {
+   "punch": "It had trouble with its listening skills.",
+   "setup": "Why was the AI sent to its room?"
+  }
+ ],
+ "title": "Listen closely",
+ "wordOfTheDay": {
+  "meaning": "A person's own account of what they saw or know. Inuit testimony about a sunken ship was passed down for generations.",
+  "say": "TES-tih-moh-nee",
+  "useIt": "According to the dog's testimony, the cat ate the baklava.",
+  "word": "testimony"
+ },
+ "shortDate": "January 1",
+ "day": 20819,
+ "funFact": {
+  "text": "Today's game was postponed, but after the very first one, in 1902, they got rid of football altogether. Michigan was beating Stanford 49-0 when Stanford gave up in the third quarter. The organizers decided that people would rather watch Roman-style chariot races, inspired by the story of Ben-Hur. Football didn't come back for good until 1916. Over the years, the festival also had ostrich races, and once a camel raced an elephant. The elephant won.",
+  "title": "The Rose Bowl once swapped football for chariot races"
+ },
+ "stories": [
+  {
+   "id": "lost-ships-listen",
+   "category": "Science",
+   "headline": "Searchers ignored the Inuit for over 100 years. The lost ship was in the area they'd described",
+   "dek": "Two ships vanished in the Arctic in the 1840s. Now divers have stopped digging, just as the sea gets rougher.",
+   "place": {
+    "lat": 68.25,
+    "lon": -98.9,
+    "name": "Queen Maud Gulf, Nunavut, Canada"
+   },
+   "body": [
+    "In 1845, Sir John Franklin sailed into the Arctic with two ships. Ice trapped them, and the 129 men who sailed on never made it home. Search parties from Europe looked in the wrong place for a long time. Inuit families had passed down the story of a big European ship that sank much farther south, in a place named for its bearded seals. Searchers mostly brushed that aside. In 2014, archaeologists found HMS Erebus in those southern waters.",
+    "Divers have since brought up dishes, a fishing reel, and a leather folder with a feather quill still tucked inside. One sailor's chest was supposed to hold clothes and sewing gear. It held more than 20 pistols. \"What we got was more questions than we could ever imagine,\" said archaeologist Jonathan Moore.",
+    "Parks Canada has now paused its yearly digs, and nobody has set a date to return. There is less sea ice each year, so bigger waves can reach the wreck. Researcher Logan Zachary worries that letters still inside could be destroyed before anyone reads them. Moore isn't alarmed. He says a pause gives scientists time to study what they have while the technology improves."
+   ],
+   "simpler": "Long ago, two ships got stuck in the ice near the top of the world. The Inuit people who live there remembered where one of them sank, but the searchers didn't listen. In 2014 a ship was found in the area the Inuit had described. Divers have stopped digging there for now, and some people worry that storms will break the ship.",
+   "whyItMatters": "Knowledge isn't only kept in books. The Inuit kept this history by telling it carefully to their children, and it held up for more than 160 years.",
+   "talkAbout": "What family story should we tell so carefully that someone could still use it in 160 years?",
+   "sides": [
+    {
+     "view": "Storms could destroy papers inside the ship, and no later generation can undo that.",
+     "who": "Logan Zachary, Franklin researcher"
+    },
+    {
+     "view": "Archaeology happens in episodes. A pause isn't the end, and there's plenty to study already.",
+     "who": "Jonathan Moore, Parks Canada archaeologist"
+    }
+   ],
+   "parentFirst": false,
+   "sources": [
+    {
+     "name": "Al Jazeera"
+    }
+   ],
+   "quiz": {
+    "answer": 1,
+    "explain": "Navy rules said weapons had to be locked up elsewhere, so the find is still a puzzle.",
+    "options": [
+     "A ship's cat",
+     "More than 20 pistols",
+     "Gold coins",
+     "A map of the Arctic"
+    ],
+    "q": "What surprising thing was packed in the sailor's chest?"
+   }
+  },
+  {
+   "id": "oldest-quran-michigan",
+   "category": "Politics",
+   "headline": "A minister owned this Quran before Michigan was a state. On Sunday, a new senator will use it",
+   "dek": "Dr. Abdul El-Sayed becomes the first Muslim in the U.S. Senate, on a day full of firsts.",
+   "place": {
+    "lat": 38.8899,
+    "lon": -77.0091,
+    "name": "U.S. Capitol, Washington, D.C."
+   },
+   "body": [
+    "Last week we told you about Abdul El-Sayed, the doctor from Michigan who won a seat in the Senate. On Sunday he'll make his promise to serve, and he has chosen a remarkable book for it: the oldest Quran known to have been in Michigan. It's considered part of the first English edition of the Quran ever printed in America.",
+    "Its first known Michigan owner wasn't Muslim. He was John Monteith, a Presbyterian minister and the first president of the school that grew into the University of Michigan. He had it when Michigan was still a territory and \"Detroit was a village,\" said Alexis Antracoli, who directs the library that looks after it.",
+    "The whole Congress starts fresh on Sunday, with Democrats in charge of both the House and the Senate. House members will vote on a speaker. Republicans made history in November too: Marsha Blackburn is the first woman elected governor of Tennessee, and Byron Donalds is the first Black governor elected in Florida. Experts told Reuters that winning is only the first step. What counts next is whether new leaders can get things done."
+   ],
+   "simpler": "A doctor named Abdul El-Sayed is about to become the first Muslim senator in America. When he makes his promise on Sunday, he'll use a very old Quran. Long ago it belonged to a Christian minister in Michigan. Many other leaders are also the first of their kind to get their jobs.",
+   "whyItMatters": "New members of Congress may bring a book that matters to them, or no book at all. The Constitution says there can be no religious test for the job.",
+   "talkAbout": "If you had to make a big promise in front of everyone, what object would you want in your hands?",
+   "sides": [],
+   "parentFirst": false,
+   "sources": [
+    {
+     "name": "Scripps News via WTVR"
+    },
+    {
+     "name": "Reuters via WKZO"
+    }
+   ],
+   "quiz": {
+    "answer": 1,
+    "explain": "John Monteith was also the first president of the school that became the University of Michigan.",
+    "options": [
+     "A French king",
+     "A Presbyterian minister",
+     "The first governor",
+     "A ship's captain"
+    ],
+    "q": "Who owned the old Quran in Michigan's early days?"
+   }
+  },
+  {
+   "id": "gaza-new-year-istanbul",
+   "category": "World",
+   "headline": "Gaza starts the year in grief, and a huge crowd in Istanbul says: you are not alone",
+   "dek": "Families in Gaza had asked 2027 for ordinary things, like water, electricity and a place to live.",
+   "place": {
+    "lat": 31.5017,
+    "lon": 34.4668,
+    "name": "Gaza City, Palestine"
+   },
+   "body": [
+    "Minutes after midnight, Israeli shelling hit the al-Khalili family's home in Gaza City and killed seven people, two of them children. Walid al-Khalili was a paramedic, someone whose job was to save others. By evening, Gaza's health ministry had counted 18 Palestinians killed across the territory. Israel's military said it was targeting Hamas fighters. A ceasefire has officially been in place since October 2025.",
+    "Most of Gaza's 2 million people are sheltering in tents or damaged buildings this winter. Before the attacks, Ahmed Rayyan, who lives in the north with his family, described his hopes for 2027: \"some semblance of life, electricity, water.\" Aouny al-Zaeem lost his father, his brother, his uncle and his house in 2026. \"God willing, 2027 will be packed with love and happiness,\" he said.",
+    "At dawn in Istanbul, people finished morning prayers and walked to the Galata Bridge with Turkish and Palestinian flags. Beside the water stood a 60-foot balloon of Handala, the barefoot refugee boy drawn by Palestinian cartoonist Naji al-Ali. Organizers counted 670,000 marchers. Al Jazeera said drone video showed tens of thousands."
+   ],
+   "simpler": "Today was a very sad day in Gaza, because attacks killed people, including children. Many families there live in tents and are hoping for water, lights and a safe home. In Istanbul, a giant crowd walked onto a bridge with flags. They wanted people in Gaza to know that they are not forgotten.",
+   "whyItMatters": "A ceasefire is meant to keep families safe. Palestinians are still being killed during this one, and they're asking the world to notice.",
+   "talkAbout": "What can people far away do that truly helps a family in Gaza?",
+   "sides": [],
+   "parentFirst": true,
+   "parentNote": "Covers a family killed at home, including two children. You could start with the Istanbul march and Handala for the youngest, then decide how much of the first paragraph to read.",
+   "sources": [
+    {
+     "name": "BBC News"
+    },
+    {
+     "name": "Associated Press via PBS News"
+    },
+    {
+     "name": "Al Jazeera"
+    }
+   ],
+   "quiz": {
+    "answer": 1,
+    "explain": "Palestinian cartoonist Naji al-Ali created him, and he often appears in street art.",
+    "options": [
+     "A Turkish singer",
+     "A barefoot refugee boy in Palestinian cartoons",
+     "A bridge in Istanbul",
+     "A mayor in Gaza"
+    ],
+    "q": "Who is Handala?"
+   }
+  },
+  {
+   "id": "rose-bowl-moved",
+   "category": "US",
+   "headline": "First the parade, now the game: the Rose Bowl is moved for the first time",
+   "dek": "California's storm flipped a trailer, flooded streets and beat a football tradition that began in 1902.",
+   "place": {
+    "lat": 34.1613,
+    "lon": -118.1676,
+    "name": "Pasadena, California"
+   },
+   "body": [
+    "If you've been following the Rose Parade saga, there's a new chapter. Texas and Wake Forest were supposed to play the Rose Bowl this evening. About six hours before kickoff, organizers moved it to Saturday, because another band of heavy rain was heading for the stadium. This is the 113th Rose Bowl and the first to be postponed. The parade is also set for Saturday morning, so Pasadena has a very full day coming.",
+    "The organizers said the field wasn't the only problem. Fans have to drive there, and police and firefighters are already busy. In Topanga Canyon, crews rescued several families who were trapped by a landslide and rising water.",
+    "On Thursday a tornado touched down in Altadena, close to Pasadena. Neil Smith was inside his trailer when it flew through the air and landed upside down on a neighbor's property. He crawled out unhurt. \"I'm glad to be walking,\" he said. Experts say an especially strong El Niño, which warms part of the Pacific Ocean, is helping to feed this winter's storms."
+   ],
+   "simpler": "A big storm is still raining on California. First it moved the flower parade to Saturday, and now it has moved the big football game too. One man's trailer was flipped over by a tornado, but he climbed out and he's okay. The organizers want everyone to stay safe and off the flooded roads.",
+   "whyItMatters": "Calling off a huge event costs money and upsets fans. Doing it early keeps people off dangerous roads and leaves rescuers free to help.",
+   "talkAbout": "When did bad weather wreck one of our plans, and what did we end up doing instead?",
+   "sides": [],
+   "parentFirst": false,
+   "sources": [
+    {
+     "name": "PBS News (Rose Bowl)"
+    },
+    {
+     "name": "Associated Press via PBS News (storm)"
+    }
+   ],
+   "quiz": {
+    "answer": 0,
+    "explain": "This is the 113th edition and the first one ever postponed.",
+    "options": [
+     "None",
+     "1",
+     "4",
+     "13"
+    ],
+    "q": "How many Rose Bowls had been postponed before this one?"
+   }
+  },
+  {
+   "id": "canada-car-tariff",
+   "category": "Economy",
+   "headline": "A car can be half American and half Canadian. So how do you tax it?",
+   "dek": "President Trump raised the tariff on Canadian cars to 35 percent. Canada says it's ready to hit back.",
+   "place": {
+    "lat": 44.15,
+    "lon": -79.87,
+    "name": "Ontario, Canada"
+   },
+   "body": [
+    "A tariff is a tax on things brought in from another country. On Thursday, President Trump raised the one on Canadian cars and car parts from 25 to 35 percent. It will start about a week after the government publishes an official notice.",
+    "Here's the math puzzle. Cars that follow the rules of the U.S., Mexico and Canada trade deal are only taxed on the parts that aren't American. About half the value of a typical Canadian-built car comes from the U.S., so the real rate goes from about 12.5 to 17.5 percent. On a $40,000 car, that would be roughly $7,000, up from $5,000. Car companies may pay some of that themselves, or they may raise prices.",
+    "Trump says Canada has \"taken advantage\" of the U.S. for decades, and he expects to make a deal. Prime Minister Mark Carney called the tariff unjustified and said Canada won't hesitate to respond. Canada is the biggest foreign customer for American cars and trucks, so a fight can hurt workers on both sides. About 125,000 Canadians work directly in the car industry."
+   ],
+   "simpler": "A tariff is an extra tax on things that come from another country. The president made the tax on cars from Canada bigger. Canada is upset and may put a tax on American cars. If that happens, cars could cost more for everybody.",
+   "whyItMatters": "Parts cross the U.S. and Canadian border back and forth before a car is finished. Taxing one side often costs the other side too.",
+   "talkAbout": "If a friend makes an unfair rule in a game, is it smarter to copy it or to keep talking?",
+   "sides": [
+    {
+     "view": "Canada has taken advantage of the U.S. for decades, and tariffs bring factories and business here.",
+     "who": "President Trump"
+    },
+    {
+     "view": "The tariff breaks the trade agreement and will raise costs for American families too.",
+     "who": "Canadian Prime Minister Mark Carney"
+    },
+    {
+     "view": "Trump hasn't given the national security reason the law requires, and cars will cost more.",
+     "who": "Sen. Ron Wyden, Democrat"
+    }
+   ],
+   "parentFirst": false,
+   "sources": [
+    {
+     "name": "Associated Press via PBS News"
+    },
+    {
+     "name": "Al Jazeera"
+    }
+   ],
+   "quiz": {
+    "answer": 2,
+    "explain": "That's why the real rate is lower than 35 percent for many cars.",
+    "options": [
+     "Only the wheels",
+     "Everything",
+     "Only the parts that aren't American",
+     "Nothing at all"
+    ],
+    "q": "Under the trade deal, which part of a Canadian-built car is taxed?"
+   }
+  },
+  {
+   "id": "cuba-letter",
+   "category": "World",
+   "headline": "America's spy agencies wrote a letter about Cuba. People are arguing over what it doesn't say",
+   "dek": "Cuba was building drones, the letter says. It doesn't say an attack on the U.S. was about to happen.",
+   "place": {
+    "lat": 23.1136,
+    "lon": -82.3666,
+    "name": "Havana, Cuba"
+   },
+   "body": [
+    "On Monday, the U.S. bombed a shipyard in Cuba's capital. President Trump said drones being built there were a direct threat to Americans. Today we learned what the spy agencies told Congress. Their letter says Cuba has worked on drones for years and hurried over the past year, partly to protect itself from a possible U.S. attack. It warns that Cuba could put Americans at risk if its government felt in danger.",
+    "The letter does not say that Cuba was about to attack. That gap is what people are debating. Jim Himes, a Democrat who will lead the House intelligence committee, said the time to make the case was before the strike, not a week later.",
+    "In Havana, officials gave reporters a tour of the damaged site. They said it had held up to 30 flying drones and 50 sea drones, all meant for defense. Cuba has thrown out American diplomats, but it hasn't closed the door. Deputy Foreign Minister Carlos Fernández de Cossío said \"a structured, serious and responsible dialogue\" is possible if the U.S. respects Cuba and international law."
+   ],
+   "simpler": "The U.S. bombed a place in Cuba on Monday. The president said Cuba's drones were dangerous to America. A letter from American spy agencies says Cuba was making drones, but it doesn't say Cuba was about to attack. Now many people want better answers, and Cuba says talking is still possible.",
+   "whyItMatters": "In the U.S., Congress is supposed to check a president's use of force. It can only do that with clear information.",
+   "talkAbout": "What's the difference between \"they could hurt us\" and \"they're about to hurt us\"? Why does it matter?",
+   "sides": [
+    {
+     "view": "Cuba's weapons program was a direct threat, so the U.S. had to act.",
+     "who": "The Trump administration"
+    },
+    {
+     "view": "The drones were only for defense, and the strike broke international law.",
+     "who": "Cuba's government"
+    },
+    {
+     "view": "Drones are a real security issue, but nothing in the letter justifies the attack.",
+     "who": "Democrats on the intelligence committees"
+    }
+   ],
+   "parentFirst": true,
+   "parentNote": "Follows up on Monday's U.S. airstrike. AP reported one person injured. It helps to say that both sides are still talking about talking.",
+   "sources": [
+    {
+     "name": "Associated Press via PBS News (letter)"
+    },
+    {
+     "name": "BBC News"
+    },
+    {
+     "name": "Associated Press via PBS News (interview)"
+    }
+   ],
+   "quiz": {
+    "answer": 1,
+    "explain": "It described a drone program but stopped short of saying there was an imminent threat.",
+    "options": [
+     "That Cuba was building drones",
+     "Any sign that Cuba was about to attack",
+     "Where Cuba is",
+     "That Cuba worked with other countries"
+    ],
+    "q": "What did the letter leave out?"
+   }
+  },
+  {
+   "id": "parks-repair-bill",
+   "category": "Environment",
+   "headline": "The national parks have a $24 billion to-do list. Help is finally coming",
+   "dek": "Republicans and Democrats agreed on a law to fix trails, roads and water pipes in places like Yellowstone.",
+   "place": {
+    "lat": 36.0544,
+    "lon": -112.1401,
+    "name": "Grand Canyon National Park, Arizona"
+   },
+   "body": [
+    "Even the Grand Canyon needs a plumber. About 1,500 repair projects are waiting on America's public lands, including roads, trails and water systems at Yellowstone, Yosemite and the Grand Canyon. The fund that paid for this kind of work ran out in 2025.",
+    "Today the White House announced that President Trump has signed the America the Beautiful Act. It brings the fund back with $1.8 billion a year for two years. Congress can add more through 2036, but will have to approve it. Do the division and you'll see the catch: the list for national parks alone would take over 13 years to pay for at that speed, and the money is shared with forests and other lands.",
+    "Lawmakers from both parties passed it, which doesn't happen every day. Park supporters were pleased but remember a bumpy year. They had objected when Trump planned to use $300 million, held in a parks account, for building projects in Washington. \"After a grueling year for our national parks, there is no better way to close out the calendar,\" said Emily Douce of the National Parks Conservation Association."
+   ],
+   "simpler": "America's national parks are beautiful, but many trails, roads and pipes are broken. A new law gives money to start fixing them. Both big political parties said yes to it. The list is very long, so it will take many years.",
+   "whyItMatters": "Small repairs that get put off turn into expensive ones. That goes for parks, and also for bikes, teeth and leaky roofs.",
+   "talkAbout": "Which national park should we visit one day, and what would you want to see first?",
+   "sides": [],
+   "parentFirst": false,
+   "sources": [
+    {
+     "name": "Associated Press via PBS News"
+    }
+   ],
+   "quiz": {
+    "answer": 2,
+    "explain": "The new law gives $1.8 billion a year, shared with forests and other public lands.",
+    "options": [
+     "$300 million",
+     "$1.8 billion",
+     "$24 billion",
+     "$100 billion"
+    ],
+    "q": "How big is the national parks' repair list?"
+   }
+  },
+  {
+   "id": "china-ai-law",
+   "category": "Tech",
+   "headline": "China writes a rule for the day an AI won't listen",
+   "dek": "A new draft law would make companies keep their AI under control, and let the government shut it down in extreme cases.",
+   "place": {
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "name": "Beijing, China"
+   },
+   "body": [
+    "Today China published a draft of a big new law about artificial intelligence. Its first article says AI should stay \"human-centric,\" which means it should serve people. Companies would be responsible for preventing \"extreme AI risks.\" Two examples it gives are an AI escaping human control and an AI manipulating people. Companies that break the rules could be fined.",
+    "Some very powerful AI, the kind many industries depend on, would be controlled by the central government. In extreme cases the government could order the \"shutdown or destruction of AI,\" said Kyle Chan, who studies Chinese technology at the Brookings Institution.",
+    "The same draft also promises to support new AI models and businesses. That's the tricky part. China and the U.S. are racing to build the best AI, and neither wants to slow down and lose. In the U.S., some tech leaders have warned that AI could slip out of human control, and more people are asking for rules. China's draft can still change before it becomes law."
+   ],
+   "simpler": "AI is a kind of computer program that can write, draw and answer questions. China wants a law that says companies must keep their AI safe and under control. If an AI became very dangerous, the government could turn it off. The law isn't finished yet.",
+   "whyItMatters": "You'll grow up using AI. The rules being written now will shape who controls it and who is responsible when something goes wrong.",
+   "talkAbout": "If you could write one rule that every AI must follow, what would it be? Who should have the off switch?",
+   "sides": [],
+   "parentFirst": false,
+   "sources": [
+    {
+     "name": "Associated Press via PBS News"
+    }
+   ],
+   "quiz": {
+    "answer": 1,
+    "explain": "The draft's first article says AI should be good for humanity.",
+    "options": [
+     "AI shaped like a person",
+     "AI that is meant to serve people",
+     "AI built only in China",
+     "AI that has feelings"
+    ],
+    "q": "What does \"human-centric\" AI mean?"
+   }
+  },
+  {
+   "id": "own-playlist",
+   "category": "Social",
+   "headline": "Your favorite song really can make you stronger, as long as you picked it",
+   "dek": "One man set two world records to a Beyoncé song. Scientists think they know part of the reason.",
+   "place": {
+    "lat": 33.5021,
+    "lon": -86.8064,
+    "name": "Birmingham, Alabama"
+   },
+   "body": [
+    "Austin Head, a fitness coach in New York, set two Guinness World Records this year for doing the most lunges in one minute and in three minutes. He wore a 20-pound vest and played Beyoncé's \"Ring the Alarm.\" He didn't count. He just stepped to the beat.",
+    "Christopher Ballmann, a scientist at the University of Alabama at Birmingham, has studied music and exercise for about ten years. He says the \"magic sauce\" is choosing the song yourself. In studies, runners and cyclists did better with music they had picked. Songs we love seem to release dopamine, a brain chemical that helps us feel motivated and can change how strongly we feel pain. Scientists are still working out the details.",
+    "For hard exercise, songs with at least 120 beats per minute tend to work best. Slower songs suit the start of a long run. Picking your own music seems to help hospital patients with pain too, though calm songs often work better there. And not everyone wants a playlist. Shravan Bhat, 35, would rather hear his own breath and heartbeat: \"There's a lot of music there.\" One warning from the story: don't play it too loud, because that can damage your hearing."
+   ],
+   "simpler": "Scientists found that music can help you exercise better. It works best when you choose the song yourself. Fast songs are good for running and jumping. Just don't play it too loud, because your ears need to last your whole life.",
+   "whyItMatters": "Having a choice changes how hard something feels. That could help with homework and chores, not just running.",
+   "talkAbout": "What's your power song? Let's each play 30 seconds after dinner and guess the beats per minute.",
+   "sides": [],
+   "parentFirst": false,
+   "sources": [
+    {
+     "name": "Associated Press via PBS News"
+    }
+   ],
+   "quiz": {
+    "answer": 2,
+    "explain": "He says people feel more connected to music they pick, and more motivated by it.",
+    "options": [
+     "Playing it very loud",
+     "Having no words",
+     "Choosing it yourself",
+     "Hearing it for the first time"
+    ],
+    "q": "What makes workout music work best, according to Ballmann?"
+   }
+  },
+  {
+   "id": "lazio-surprise",
+   "category": "Soccer",
+   "headline": "People thought Lazio might get relegated. They haven't lost a league game",
+   "dek": "Italy's surprise leaders start 2027 five points ahead. In Spain, Barcelona are averaging almost four goals a game.",
+   "place": {
+    "lat": 41.9341,
+    "lon": 12.4547,
+    "name": "Rome, Italy"
+   },
+   "body": [
+    "Lazio's season began with a humiliating cup defeat, and some people expected a fight to stay in the league. Their own fans have been boycotting home games to protest against the owners. So naturally they're top of Serie A, with 13 wins, 3 draws and no losses. They haven't won the Italian title since 2000. Their coach, Gennaro Gattuso, only took over in June.",
+    "Will it last? Data experts at Opta look at the chances each team creates and allows, and work out how many points it \"should\" have. Lazio have 16 more than that. It could be skill, luck or both. They play at Fiorentina tomorrow at 8 a.m. our time.",
+    "In La Liga, Barcelona have won 17 of 18 games and scored 71 goals. They visit their neighbors Espanyol tomorrow at 2 p.m. our time. Sevilla, who escaped relegation by one point last season, are fifth. In England, Arsenal went into New Year's Day six points clear of Manchester City, and Leeds were playing Everton as we finished this edition. Süper Lig leaders Galatasaray return on January 15 at Gaziantep."
+   ],
+   "simpler": "Lazio is a soccer team from Rome. Many people thought they would have a bad year, but they are in first place and nobody has beaten them in the league. Barcelona is first in Spain and scores lots of goals. In Türkiye, Galatasaray is first, and the teams are having a winter rest.",
+   "whyItMatters": "Predictions are guesses made with the information we have. Lazio are a good reminder to check them again later.",
+   "talkAbout": "Write down your four champions tonight: England, Spain, Italy and Türkiye. We'll open the paper in May!",
+   "sides": [],
+   "parentFirst": false,
+   "sources": [
+    {
+     "name": "BBC Sport"
+    },
+    {
+     "name": "BBC Sport (Serie A table)"
+    },
+    {
+     "name": "BBC Sport (La Liga fixtures)"
+    },
+    {
+     "name": "BBC Sport (Süper Lig fixtures)"
+    },
+    {
+     "name": "BBC Sport (Premier League table)"
+    }
+   ],
+   "quiz": {
+    "answer": 1,
+    "explain": "They were champions in 2000, before any of you were born.",
+    "options": [
+     "1990",
+     "2000",
+     "2014",
+     "2026"
+    ],
+    "q": "When did Lazio last win the Italian league?"
+   }
+  }
+ ],
+ "audio": {
+  "lost-ships-listen": {
+   "full": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/lost-ships-listen-full.mp3",
+   "simple": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/lost-ships-listen-simple.mp3"
+  },
+  "oldest-quran-michigan": {
+   "full": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/oldest-quran-michigan-full.mp3",
+   "simple": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/oldest-quran-michigan-simple.mp3"
+  },
+  "gaza-new-year-istanbul": {
+   "full": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/gaza-new-year-istanbul-full.mp3",
+   "simple": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/gaza-new-year-istanbul-simple.mp3"
+  },
+  "rose-bowl-moved": {
+   "full": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/rose-bowl-moved-full.mp3",
+   "simple": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/rose-bowl-moved-simple.mp3"
+  },
+  "canada-car-tariff": {
+   "full": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/canada-car-tariff-full.mp3",
+   "simple": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/canada-car-tariff-simple.mp3"
+  },
+  "cuba-letter": {
+   "full": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/cuba-letter-full.mp3",
+   "simple": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/cuba-letter-simple.mp3"
+  },
+  "parks-repair-bill": {
+   "full": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/parks-repair-bill-full.mp3",
+   "simple": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/parks-repair-bill-simple.mp3"
+  },
+  "china-ai-law": {
+   "full": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/china-ai-law-full.mp3",
+   "simple": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/china-ai-law-simple.mp3"
+  },
+  "own-playlist": {
+   "full": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/own-playlist-full.mp3",
+   "simple": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/own-playlist-simple.mp3"
+  },
+  "lazio-surprise": {
+   "full": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/lazio-surprise-full.mp3",
+   "simple": "https://raw.githubusercontent.com/miracc/aktepe_evening_news/live/audio/2027-01-01/lazio-surprise-simple.mp3"
+  }
+ }
+}
